@@ -16,5 +16,5 @@ Este repositório contém dois programas desenvolvidos em Assembly.
 ## 🎥 Vídeo Explicativo
 O vídeo com a explicação detalhada dos códigos, bem como a apresentação dos integrantes, pode ser acessado através do link:
 
-👉 
+👉 https://youtu.be/0xVVznby28M
 
